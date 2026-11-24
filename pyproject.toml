@@ -5,6 +5,8 @@ description = "Build, experiment with and evaluate a system that summarises comp
 requires-python = ">=3.14,<3.15"
 dependencies = [
   "fastapi",
+  "matplotlib>=3.11.2",
+  "pandas>=3.1.1",
   "pydantic",
   "uvicorn",
 ]
